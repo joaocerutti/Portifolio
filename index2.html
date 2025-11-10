@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Document</title>
+    <script src="java.js">defer</script>
+</head>
+<body>
+
+    <div id="barra"><h1>João Vitor Cerutti</h1>
+        <label class="switch">
+            <input type="checkbox" onclick="dark()" class="dark">
+            <span class="slider round"></span>
+        </label>
+    <div class="botao">
+<a href="index.html">Voltar ao início</a>
+</div>
+
+<div data-aos="fade-up" class="formulario">
+    <div class="formu"><h1>Formulário de Contatos</h1></div>
+    <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="7636c289-0552-4456-809d-748913588c86">
+        <div class="part1">
+            <input type="text" name="name" placeholder="Nome:" required>
+            <input type="text" id="telefone" name="telefone" placeholder="Telefone:(00)0000-0000" required oninput=mascara_telefone() maxlength="14">
+        </div>
+        <div class="part2"> 
+            <textarea name="message" placeholder="Mensagem:"  required></textarea>
+        </div>
+        <div class="part3">
+            <button type="submit"><h1>Enviar</h1></button>
+        </div>
+        
+      </form>
+</div>
+
+<footer class="rodape"><p>João Vitor Cerutti</p></footer>
+
+</body>
+</html>
